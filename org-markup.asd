@@ -1,7 +1,7 @@
 (defsystem "org-markup"
   :version "0.1.1"
   :description "Org-mode subset parser producing the markdown-protocol plain-list block / inline AST, plus #+KEYWORD metadata"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :serial t
   :pathname "src"
