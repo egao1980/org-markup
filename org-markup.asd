@@ -12,7 +12,7 @@
   :in-order-to ((test-op (test-op "org-markup/tests"))))
 
 (defsystem "org-markup/tests"
-  :depends-on ("org-markup" "rove")
+  :depends-on ("org-markup" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
